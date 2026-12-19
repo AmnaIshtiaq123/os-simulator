@@ -1,0 +1,5 @@
+=== SIMULATOR ENGINE INITIALIZED ===
+[2026-06-16 22:43:13] [SYSTEM] [AUTH] -> User 'amna' logged in successfully with role 'Student'.
+[2026-06-16 22:44:52] [FILE_SYS] [SUCCESS] -> Created directory 'osproject'
+[2026-12-19 15:35:12] [SYSTEM] [INITIALIZED] → Simulator engine started.
+[2026-12-19 15:35:28] [SYSTEM] [AUTH] → User 'amna' logged in with role 'Guest'.
